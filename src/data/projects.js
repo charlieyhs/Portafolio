@@ -1,4 +1,4 @@
-import { gym, motoViewer, rinconesBoyaca, savingsFund } from "../assets/images";
+import { gym, motoViewer, veredeando, savingsFund } from "../assets/images";
 
 export const projects = [
     {
@@ -70,8 +70,8 @@ export const projects = [
         id: "04",
         category: "frontend",
         status: "wip",
-        name: "projects.rincones-boyaca",
-        description: "projects.rincones-boyaca-description",
+        name: "projects.veredeando",
+        description: "projects.veredeando-description",
         skills: [
             {id: "1", name: "React"},
             {id: "2", name: "Leaflet"},
@@ -79,9 +79,9 @@ export const projects = [
             {id: "4", name: "JavaScript"},
             {id: "5", name: "Vite"},
         ],
-        link: "https://charlieyhs.github.io/rincones_boyaca/",
-        frontend: "https://github.com/charlieyhs/rincones_boyaca",
-        img: rinconesBoyaca,
-        altImg: "projects.rincones-boyaca-alt-img"
+        link: "https://charlieyhs.github.io/veredeando/",
+        frontend: "https://github.com/charlieyhs/veredeando",
+        img: veredeando,
+        altImg: "projects.veredeando-alt-img"
     },
 ]
